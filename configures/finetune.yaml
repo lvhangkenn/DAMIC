@@ -1,16 +1,16 @@
+dataset: finetune-biogenadme
+model_path: ckpt/XXX.pt
+
 batch_size: 5120
-dataset: pretrain
-drop_ratio: 0.5
-emb_dim: 300
+lr: 0.002
+wdecay: 0.00001
 epochs: 300
+patience: 70
+
+emb_dim: 300
+hidden: 4
+task_dropout: 0.85
+
 gpu_id: 0
-initw_name: default
-lr: 0.01
-model_path: ckpt/pretrain.pt
-n_steps: 1
-no_print: false
 num_workers: 0
-patience: 50
-trails: 2
-walk_length: 3
-wdecay: 1.0e-05
+no_print: false
