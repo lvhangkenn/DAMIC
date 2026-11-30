@@ -1,0 +1,2 @@
+Place the official KPGT base.pth in this directory.
+Expected path: pretrained/pretrained/base/base.pth

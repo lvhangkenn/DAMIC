@@ -1,0 +1,4 @@
+# Recommended: use third_party/KPGT/environment.yml for exact compatibility.
+# Core extra packages used only by tools/extract_kpgt_features.py:
+dgllife==0.2.9
+pandas-flavor==0.2.0
