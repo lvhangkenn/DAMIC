@@ -4,10 +4,6 @@ This repository contains the implementation of **DAMIC: Dual-perspective Alignme
 
 DAMIC integrates molecular structural views and incomplete cellular responses through cross-modal molecular feature reconstruction, neighbor-derived modality augmentation, and dual-perspective multimodal alignment.
 
-<p align="center">
-  <img src="figures/framework.png" alt="Overview of the DAMIC framework" width="100%">
-</p>
-
 The DAMIC framework consists of three components: multimodal molecular representation learning through cross-modal molecular feature reconstruction, incomplete cellular response representation learning with neighbor-derived modality augmentation, and dual-perspective multimodal alignment combining context graph-based local alignment and Gramian volume-based global alignment.
 
 ## Data preparation
